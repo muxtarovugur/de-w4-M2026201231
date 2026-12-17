@@ -1,0 +1,25 @@
+2026-12-17 19:34:21,408 | INFO | extract | REQUEST day=2026-11-03 page=1 attempt=1
+2026-12-17 19:34:21,413 | INFO | extract | SUCCESS day=2026-11-03 page=1 status=200
+2026-12-17 19:34:21,414 | INFO | extract | REQUEST day=2026-11-03 page=2 attempt=1
+2026-12-17 19:34:21,417 | INFO | extract | SUCCESS day=2026-11-03 page=2 status=200
+2026-12-17 19:34:21,418 | INFO | extract | REQUEST day=2026-11-03 page=3 attempt=1
+2026-12-17 19:34:21,421 | INFO | extract | SUCCESS day=2026-11-03 page=3 status=200
+2026-12-17 19:34:21,421 | INFO | extract | REQUEST day=2026-11-03 page=4 attempt=1
+2026-12-17 19:34:21,424 | INFO | extract | SUCCESS day=2026-11-03 page=4 status=200
+2026-12-17 19:34:21,425 | INFO | extract | REQUEST day=2026-11-03 page=5 attempt=1
+2026-12-17 19:34:21,427 | INFO | extract | SUCCESS day=2026-11-03 page=5 status=200
+2026-12-17 19:34:21,427 | INFO | extract | REQUEST day=2026-11-03 page=6 attempt=1
+2026-12-17 19:34:21,429 | INFO | extract | SUCCESS day=2026-11-03 page=6 status=200
+2026-12-17 19:34:21,429 | INFO | extract | REQUEST day=2026-11-03 page=7 attempt=1
+2026-12-17 19:34:21,433 | INFO | extract | SUCCESS day=2026-11-03 page=7 status=200
+2026-12-17 19:34:21,433 | INFO | extract | REQUEST day=2026-11-03 page=8 attempt=1
+2026-12-17 19:34:21,435 | WARNING | extract | STATUS_503 day=2026-11-03 page=8 attempt=1 wait=0.52s
+2026-12-17 19:34:21,956 | INFO | extract | REQUEST day=2026-11-03 page=8 attempt=2
+2026-12-17 19:34:21,958 | INFO | extract | SUCCESS day=2026-11-03 page=8 status=200
+2026-12-17 19:34:21,958 | INFO | extract | REQUEST day=2026-11-03 page=9 attempt=1
+2026-12-17 19:34:21,960 | INFO | extract | SUCCESS day=2026-11-03 page=9 status=200
+2026-12-17 19:34:21,960 | INFO | extract | PAGINATION_END day=2026-11-03 last_page=8
+2026-12-17 19:34:21,960 | INFO | extract | EXTRACT_DONE day=2026-11-03 total_items=144 out_dir=bronze/2026-11-03
+2026-12-17 19:34:53,418 | INFO | transform | TRANSFORM_DONE day=2026-11-03 silver_rows=144 gold_rows=6
+2026-12-17 19:35:00,878 | INFO | load | LOAD_DONE day=2026-11-03 upserted_rows=6 total_gold_rows=6
+2026-12-17 19:35:05,787 | INFO | load | LOAD_DONE day=2026-11-03 upserted_rows=6 total_gold_rows=6
